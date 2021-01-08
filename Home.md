@@ -20,4 +20,4 @@ Caso for um erro do python (com a aba amarela) copie o erro.
 
 [6. Geração de Zonas de Manejo](https://github.com/gustavowillam/SmartMapPlugin/wiki/6.-Gera%C3%A7%C3%A3o-de-Zonas-de-Manejo)
 
-[7. Sobre o Smart-Map]()
+[7. Sobre o Smart-Map](https://github.com/gustavowillam/SmartMapPlugin/wiki/7.-Sobre-o-Smart-Map)
