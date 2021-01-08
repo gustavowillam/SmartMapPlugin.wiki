@@ -12,11 +12,11 @@ Caso for um erro do python (com a aba amarela) copie o erro.
 
 [2. Importação de dados de uma layer do QGIS](https://github.com/gustavowillam/SmartMapPlugin/wiki/2.-Importa%C3%A7%C3%A3o-de-dados-de-uma-layer-do-QGIS)
 
-[3. Configuração do Grid de Interpolação](https://github.com/gustavowillam/SmartMapPlugin/wiki/3.Configura%C3%A7%C3%A3o-do-Grid-de-Interpola%C3%A7%C3%A3o)
+[3. Configuração do Grid de Interpolação](https://github.com/gustavowillam/SmartMapPlugin/wiki/3.-Configura%C3%A7%C3%A3o-do-Grid-de-Interpola%C3%A7%C3%A3o)
 
-[4. Interpolação utilizando Krigagem Ordinária](https://github.com/gustavowillam/SmartMapPlugin/wiki/4.Interpola%C3%A7%C3%A3o-utilizando-Krigagem-Ordin%C3%A1ria)
+[4. Interpolação utilizando Krigagem Ordinária](https://github.com/gustavowillam/SmartMapPlugin/wiki/4.-Interpola%C3%A7%C3%A3o-utilizando-Krigagem-Ordin%C3%A1ria)
 
-[5. Interpolação utilizando Machine Learning](https://github.com/gustavowillam/SmartMapPlugin/wiki/5.Interpola%C3%A7%C3%A3o-utilizando-Machine-Learning)
+[5. Interpolação utilizando Machine Learning](https://github.com/gustavowillam/SmartMapPlugin/wiki/5.-Interpola%C3%A7%C3%A3o-utilizando-Machine-Learning)
 
 [6. Geração de Zonas de Manejo](https://github.com/gustavowillam/SmartMapPlugin/wiki/6.-Gera%C3%A7%C3%A3o-de-Zonas-de-Manejo)
 
