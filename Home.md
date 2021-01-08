@@ -8,7 +8,7 @@ Caso for um erro do python (com a aba amarela) copie o erro.
 
 # Conteúdo
 
-1.Instalação
+[1.Instalação](https://github.com/gustavowillam/SmartMapPlugin/wiki/1.-Instala%C3%A7%C3%A3o)
 
 2.Importação de dados de uma layer do QGIS
 
