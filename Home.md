@@ -23,12 +23,21 @@ Caso for um erro do python (com a aba amarela) copie o erro.
 
 [5. Interpolação utilizando Machine Learning](https://github.com/gustavowillam/SmartMapPlugin/wiki/5.-Interpola%C3%A7%C3%A3o-utilizando-Machine-Learning)
 
-* Geração do Modelo SVM (Support Vector Machine)
+* [Geração do Modelo SVM (Support Vector Machine)](https://github.com/gustavowillam/SmartMapPlugin/wiki/5.-Interpola%C3%A7%C3%A3o-utilizando-Machine-Learning/#Gera%C3%A7%C3%A3o-do-Modelo-Support-Vector-Machine)
 
-* Validação Cruzada
+* [Validação Cruzada](https://github.com/gustavowillam/SmartMapPlugin/wiki/5.-Interpola%C3%A7%C3%A3o-utilizando-Machine-Learning/#valida%C3%A7%C3%A3o-cruzada)
 
-* Mapa Interpolado
+* [Mapa Interpolado](https://github.com/gustavowillam/SmartMapPlugin/wiki/5.-Interpola%C3%A7%C3%A3o-utilizando-Machine-Learning/#Mapa-Interpolado)
 
-*Seleção de Variáveis
+* [Seleção de Variáveis](https://github.com/gustavowillam/SmartMapPlugin/wiki/5.-Interpola%C3%A7%C3%A3o-utilizando-Machine-Learning#Sele%C3%A7%C3%A3o-de-Vari%C3%A1veis)
+
+
+6. Geração de Zonas de Manejo
+
+* Seleção de Variáveis para gerar Zonas de Manejo
+
+* Cálculo do número ideal de Zonas de Manejo
+
+* Mapa Interpolado de Zonas de Manejo 
 
 [7. Sobre o Smart-Map](https://github.com/gustavowillam/SmartMapPlugin/wiki/7.-Sobre-o-Smart-Map)
