@@ -32,12 +32,12 @@ Caso for um erro do python (com a aba amarela) copie o erro.
 * [Seleção de Variáveis](https://github.com/gustavowillam/SmartMapPlugin/wiki/5.-Interpola%C3%A7%C3%A3o-utilizando-Machine-Learning#Sele%C3%A7%C3%A3o-de-Vari%C3%A1veis)
 
 
-6. Geração de Zonas de Manejo
+[6. Geração de Zonas de Manejo](https://github.com/gustavowillam/SmartMapPlugin/wiki/6.-Gera%C3%A7%C3%A3o-de-Zonas-de-Manejo)
 
-* Seleção de Variáveis para gerar Zonas de Manejo
+* [Seleção de Variáveis para gerar Zonas de Manejo](https://github.com/gustavowillam/SmartMapPlugin/wiki/6.-Gera%C3%A7%C3%A3o-de-Zonas-de-Manejo/#Sele%C3%A7%C3%A3o-de-Vari%C3%A1veis-para-gerar-Zonas-de-Manejo)
 
-* Cálculo do número ideal de Zonas de Manejo
+* [Cálculo do número ideal de Zonas de Manejo](https://github.com/gustavowillam/SmartMapPlugin/wiki/6.-Gera%C3%A7%C3%A3o-de-Zonas-de-Manejo/#C%C3%A1lculo-do-n%C3%BAmero-ideal-de-Zonas-de-Manejo)
 
-* Mapa Interpolado de Zonas de Manejo 
+* [Mapa Interpolado de Zonas de Manejo](https://github.com/gustavowillam/SmartMapPlugin/wiki/6.-Gera%C3%A7%C3%A3o-de-Zonas-de-Manejo/#Mapa-Interpolado-de-Zonas-de-Manejo) 
 
 [7. Sobre o Smart-Map](https://github.com/gustavowillam/SmartMapPlugin/wiki/7.-Sobre-o-Smart-Map)
