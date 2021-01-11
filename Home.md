@@ -23,7 +23,7 @@ Caso for um erro do python (com a aba amarela) copie o erro.
 
 [5. Interpolação utilizando Machine Learning](https://github.com/gustavowillam/SmartMapPlugin/wiki/5.-Interpola%C3%A7%C3%A3o-utilizando-Machine-Learning)
 
-* Geração do Modelo de Machine Learning
+* Geração do Modelo SVM (Support Vector Machine)
 
 * Validação Cruzada
 
