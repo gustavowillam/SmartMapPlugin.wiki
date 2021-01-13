@@ -20,8 +20,11 @@ Caso for um erro do python (com a aba amarela) copie o erro.
 [4. Interpolação utilizando Krigagem Ordinária](https://github.com/gustavowillam/SmartMapPlugin/wiki/4.-Interpola%C3%A7%C3%A3o-utilizando-Krigagem-Ordin%C3%A1ria)
 
 * [Ajuste do Semivariograma](https://github.com/gustavowillam/SmartMapPlugin/wiki/4.-Interpola%C3%A7%C3%A3o-utilizando-Krigagem-Ordin%C3%A1ria#ajuste-do-semivariograma)
+
 * [Validação Cruzada](https://github.com/gustavowillam/SmartMapPlugin/wiki/4.-Interpola%C3%A7%C3%A3o-utilizando-Krigagem-Ordin%C3%A1ria#valida%C3%A7%C3%A3o-cruzada)
+
 * [Mapa Interpolado](https://github.com/gustavowillam/SmartMapPlugin/wiki/4.-Interpola%C3%A7%C3%A3o-utilizando-Krigagem-Ordin%C3%A1ria#mapa-interpolado)
+
 * [Parâmetros Salvos](https://github.com/gustavowillam/SmartMapPlugin/wiki/4.-Interpola%C3%A7%C3%A3o-utilizando-Krigagem-Ordin%C3%A1ria#par%C3%A2metros-salvos)
 
 [5. Interpolação utilizando Machine Learning](https://github.com/gustavowillam/SmartMapPlugin/wiki/5.-Interpola%C3%A7%C3%A3o-utilizando-Machine-Learning)
