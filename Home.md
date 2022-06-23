@@ -1,3 +1,9 @@
+
+# Como citar o artigo que descreve o software:
+
+Pereira, G.W.; Valente, D.S.M.; Queiroz, D.M.d.; Coelho, A.L.d.F.; Costa, M.M.; Grift, T. [Smart-Map: An Open-Source QGIS Plugin for Digital Mapping Using Machine Learning Techniques and Ordinary Kriging. Agronomy 2022, 12, 1350.](https://www.mdpi.com/2073-4395/12/6/1350/htm) https://doi.org/10.3390/agronomy12061350
+
+
 # Introdução
 
 
